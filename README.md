@@ -1,16 +1,61 @@
-# React + Vite
+# RD Corps - Corporate Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Official landing page for **RD Corps**, a software house specializing in mobile apps, web development, and custom IT solutions.
 
-Currently, two official plugins are available:
+**Live Demo:** [https://rohmat97.github.io/rd-corps/](https://rohmat97.github.io/rd-corps/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Overview
 
-## React Compiler
+This project is a modern, responsive business profile built to showcase the services and expertise of RD Corps. It features a clean, dark-themed UI designed to reflect professionalism and technical capability.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Services Highlighted
+- **Mobile App Development** (iOS & Android)
+- **Web Applications** (React, Modern Frontend)
+- **Custom Software & IT Consulting**
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Framework:** [React](https://react.dev/) + [Vite](https://vitejs.dev/)
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
+- **Deployment:** GitHub Pages
+- **Package Manager:** npm
+
+## 💻 Local Development
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/rohmat97/rd-corps.git
+   cd rd-corps
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:5173](http://localhost:5173) to view it in your browser.
+
+## 🌍 Deployment
+
+This project is configured to deploy automatically to **GitHub Pages**.
+
+To deploy manual updates:
+
+```bash
+npm run deploy
+```
+This command runs the build script (`vite build`) and pushes the `dist` folder to the `gh-pages` branch.
+
+## 📂 Project Structure
+
+- `src/App.jsx` - Main landing page component
+- `src/index.css` - Tailwind CSS imports and global styles
+- `public/logo.png` - Company logo asset
+- `vite.config.js` - Configuration (including base path for GitHub Pages)
+
+---
+© 2026 RD Corps. All rights reserved.
