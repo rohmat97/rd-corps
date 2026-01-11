@@ -2,34 +2,38 @@ function App() {
   return (
     <div className="min-h-screen bg-slate-950 text-slate-50">
       <div className="mx-auto flex min-h-screen max-w-5xl flex-col px-6 py-10 md:px-10">
-        <header className="mb-12 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-sky-400">
-              Information Technology · Software House
-            </p>
-            <h1 className="mt-3 text-3xl font-bold tracking-tight md:text-4xl">
-              Your partner for mobile, web, and custom software.
-            </h1>
-            <p className="mt-3 max-w-xl text-sm text-slate-300 md:text-base">
-              We design, build, and maintain digital products — from mobile
-              applications and modern web apps to bespoke software solutions
-              tailored to your business.
-            </p>
-          </div>
-          <div className="flex items-center gap-4">
+        <header className="mb-16 flex items-center justify-between">
+          <div className="flex items-center gap-3">
             <img
               src={`${import.meta.env.BASE_URL}logo.png`}
               alt="Company logo"
               className="h-10 w-10 rounded-full border border-slate-700 bg-slate-900 object-cover"
             />
-            <a
-              href="#contact"
-              className="inline-flex items-center justify-center rounded-full bg-sky-500 px-5 py-2 text-sm font-medium text-white shadow-lg shadow-sky-500/30 transition hover:bg-sky-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
-            >
-              Let&apos;s talk
-            </a>
+            <span className="text-lg font-bold tracking-tight text-slate-100">
+              RD Corps
+            </span>
           </div>
+          <a
+            href="#contact"
+            className="inline-flex items-center justify-center rounded-full bg-sky-500 px-5 py-2 text-sm font-medium text-white shadow-lg shadow-sky-500/30 transition hover:bg-sky-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+          >
+            Let&apos;s talk
+          </a>
         </header>
+
+        <div className="mb-16">
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-sky-400">
+            Information Technology · Software House
+          </p>
+          <h1 className="mt-3 text-3xl font-bold tracking-tight md:text-5xl">
+            Your partner for mobile, web, and custom software.
+          </h1>
+          <p className="mt-4 max-w-2xl text-base text-slate-300 md:text-lg">
+            We design, build, and maintain digital products — from mobile
+            applications and modern web apps to bespoke software solutions
+            tailored to your business.
+          </p>
+        </div>
 
         <main className="grid flex-1 gap-10 md:grid-cols-[1.4fr,1.8fr] md:items-start">
           <section className="space-y-6">
